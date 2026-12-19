@@ -1,0 +1,21 @@
+{
+  "brand": {
+    "blue": { "value": "#0088FC", "use": "NeurixOne blue. Primary brand color, links and highlights." },
+    "blueLight": { "value": "#38A2FD", "use": "Top of the icon gradient, glows." },
+    "blueDeep": { "value": "#007AE3", "use": "Bottom of the icon gradient, pressed states." },
+    "ink": { "value": "#111111", "use": "Default dark background." },
+    "inkSoft": { "value": "#14171C", "use": "Dark text on light backgrounds." },
+    "paper": { "value": "#F4F6F9", "use": "Light background." }
+  },
+  "apps": {
+    "neurixone": { "name": "NeurixOne", "value": "#0088FC", "light": "#38A2FD", "deep": "#007AE3" },
+    "live": { "name": "Neurix Live", "value": "#9C6ED8", "light": "#B28EE1", "deep": "#8C63C2" },
+    "cast": { "name": "Neurix Cast", "value": "#C15FB1", "light": "#CF82C2", "deep": "#AE569F" },
+    "arena": { "name": "Neurix Arena", "value": "#8377E4", "light": "#9E95EA", "deep": "#766BCD" },
+    "store": { "name": "Neurix Store", "value": "#AD8106", "light": "#BF9D3D", "deep": "#9C7405" },
+    "maps": { "name": "Neurix Maps", "value": "#6480E9", "light": "#869CEE", "deep": "#5A73D2" },
+    "data": { "name": "Neurix Data", "value": "#0B9E91", "light": "#41B3A9", "deep": "#0A8E82" },
+    "canvas": { "name": "Neurix Canvas", "value": "#CF5A93", "light": "#DA7EAB", "deep": "#BA5184" },
+    "kinetic": { "name": "Neurix Kinetic", "value": "#719901", "light": "#90AF39", "deep": "#668A01" }
+  }
+}

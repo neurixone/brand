@@ -1,0 +1,36 @@
+/* NeurixOne brand colors. Source: tokens/colors.json */
+:root {
+  --nx-blue: #0088FC;
+  --nx-blue-light: #38A2FD;
+  --nx-blue-deep: #007AE3;
+  --nx-ink: #111111;
+  --nx-ink-soft: #14171C;
+  --nx-paper: #F4F6F9;
+  --nx-app-neurixone: #0088FC;
+  --nx-app-neurixone-light: #38A2FD;
+  --nx-app-neurixone-deep: #007AE3;
+  --nx-app-live: #9C6ED8;
+  --nx-app-live-light: #B28EE1;
+  --nx-app-live-deep: #8C63C2;
+  --nx-app-cast: #C15FB1;
+  --nx-app-cast-light: #CF82C2;
+  --nx-app-cast-deep: #AE569F;
+  --nx-app-arena: #8377E4;
+  --nx-app-arena-light: #9E95EA;
+  --nx-app-arena-deep: #766BCD;
+  --nx-app-store: #AD8106;
+  --nx-app-store-light: #BF9D3D;
+  --nx-app-store-deep: #9C7405;
+  --nx-app-maps: #6480E9;
+  --nx-app-maps-light: #869CEE;
+  --nx-app-maps-deep: #5A73D2;
+  --nx-app-data: #0B9E91;
+  --nx-app-data-light: #41B3A9;
+  --nx-app-data-deep: #0A8E82;
+  --nx-app-canvas: #CF5A93;
+  --nx-app-canvas-light: #DA7EAB;
+  --nx-app-canvas-deep: #BA5184;
+  --nx-app-kinetic: #719901;
+  --nx-app-kinetic-light: #90AF39;
+  --nx-app-kinetic-deep: #668A01;
+}
